@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.9] - 2026-12-02
+
+### Chores
+
+- uv lock --upgrade
+- sync the managed files with the released templates (#98)
+
 ## [0.1.8] - 2026-11-28
 
 ### Chores

@@ -16,7 +16,7 @@ Vergil's full cycle. The design is in
 
 ## Status
 
-A test fixture. It is never published to a package registry.
+A test fixture. It is never published to a package registry. This line was added by the coordinated release probe (vergil-project/vergil-tooling#5363).
 
 ## Overview
 

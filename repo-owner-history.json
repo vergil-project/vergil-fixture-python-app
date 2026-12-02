@@ -1,0 +1,7 @@
+{
+  "action": "take",
+  "actor": "user",
+  "at": "2026-12-02T14:19:55Z",
+  "reason": "",
+  "record": "{\n  \"epic\": \"vergil-project/.github#1987\",\n  \"group\": [\n    \"vergil-project/vergil-fixture-python-app\",\n    \"vergil-project/vergil-fixture-ts-lib\"\n  ],\n  \"run\": {\n    \"host\": \"lima-vergil-user\",\n    \"identity\": \"user\",\n    \"run_dir\": \"/Users/pmoore/dev/projects/vergil-project/.github/build/.vergil-state/operational/1988\",\n    \"token\": \"9c0697679ac919e38e4ea9118fbd2d0b\"\n  },\n  \"taken_at\": \"2026-12-02T14:19:55Z\",\n  \"task\": \"vergil-project/.github#1988\"\n}\n"
+}

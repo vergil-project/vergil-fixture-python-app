@@ -35,7 +35,7 @@ def _run(args: argparse.Namespace, console: Console) -> int:
 
 COMMAND = Command(
     name="release",
-    help="Print the release segment (the dotted release numbers) of each version.",
+    help="Print the release segment of each version.",
     configure=_configure,
     run=_run,
 )

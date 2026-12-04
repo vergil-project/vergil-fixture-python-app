@@ -28,6 +28,7 @@ def test_every_command_is_registered_once() -> None:
         "public",
         "local",
         "epoch",
+        "release",
     ]
     assert len(set(names)) == len(names)
 

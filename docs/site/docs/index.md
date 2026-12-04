@@ -28,7 +28,8 @@ The design is in the epic's spec,
 ## The program
 
 [Usage](usage.md) describes each of the subcommands of
-`vergil-fixture-python-app`.
+`vergil-fixture-python-app`. [Getting Started](getting-started.md) shows how
+to run it from a clone.
 
 The program grows by one small change per fixture run, so it is built to
 take one more subcommand without restructuring: a subcommand is one module

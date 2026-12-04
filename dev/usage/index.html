@@ -197,6 +197,7 @@
     GitHub
   </div>
 </a>
+<a class="vrg-hub-link" href="https://vergil-project.github.io/docs/">Vergil project docs</a>
       </div>
     
   </nav>
@@ -313,6 +314,7 @@
     GitHub
   </div>
 </a>
+<a class="vrg-hub-link" href="https://vergil-project.github.io/docs/">Vergil project docs</a>
     </div>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -580,6 +582,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#release-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        release VERSION...
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -751,6 +764,17 @@
     <span class="md-ellipsis">
       
         epoch VERSION...
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        release VERSION...
       
     </span>
   </a>
@@ -943,6 +967,19 @@ epoch is the integer before <code>!</code>, and is <code>0</code> when the versi
 <span class="go">1</span>
 <span class="go">0</span>
 <span class="go">2</span>
+</code></pre></div>
+<p>A version that is not valid under PEP 440 fails, and nothing is printed.</p>
+<h2 id="release-version"><code>release VERSION...</code><a class="headerlink" href="#release-version" title="Permanent link">&para;</a></h2>
+<p>Print the release segment of each of one or more
+<a href="https://peps.python.org/pep-0440/">PEP 440</a> versions, using <code>packaging</code>,
+one per line in the order given. The release segment is the dotted release
+numbers only: the epoch and any pre-release, post-release, development or
+local part are dropped. The numbers are neither padded nor cut, as with
+<code>base</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="gp">$ </span>vergil-fixture-python-app<span class="w"> </span>release<span class="w"> </span><span class="m">1</span>!2.0<span class="w"> </span><span class="m">3</span>.1.0rc1<span class="w"> </span><span class="m">4</span>.0.post1+local.7
+<span class="go">2.0</span>
+<span class="go">3.1.0</span>
+<span class="go">4.0</span>
 </code></pre></div>
 <p>A version that is not valid under PEP 440 fails, and nothing is printed.</p>
 

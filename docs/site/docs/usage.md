@@ -217,3 +217,21 @@ $ vergil-fixture-python-app epoch 1!2.0 3.1 2!0.1.dev4
 ```
 
 A version that is not valid under PEP 440 fails, and nothing is printed.
+
+## `release VERSION...`
+
+Print the release segment of each of one or more
+[PEP 440](https://peps.python.org/pep-0440/) versions, using `packaging`,
+one per line in the order given. The release segment is the dotted release
+numbers only: the epoch and any pre-release, post-release, development or
+local part are dropped. The numbers are neither padded nor cut, as with
+`base`.
+
+```console
+$ vergil-fixture-python-app release 1!2.0 3.1.0rc1 4.0.post1+local.7
+2.0
+3.1.0
+4.0
+```
+
+A version that is not valid under PEP 440 fails, and nothing is printed.

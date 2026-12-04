@@ -18,6 +18,7 @@ from vergil_fixture_python_app.commands import (
     match,
     normalize,
     public,
+    release,
     sort,
 )
 
@@ -34,4 +35,5 @@ COMMANDS = (
     public.COMMAND,
     local.COMMAND,
     epoch.COMMAND,
+    release.COMMAND,
 )

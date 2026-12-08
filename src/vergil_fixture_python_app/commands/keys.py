@@ -29,12 +29,12 @@ def _load(path: Path) -> dict[object, object]:
     try:
         # Bytes, so YAML's own encoding detection applies and an undecodable
         # file is a YAMLError like any other malformed document.
-        document = yaml.safe_load(data)
+        document: object = yaml.safe_load(data)
     except yaml.YAMLError as exc:
         raise CommandError(f"{path} is not valid YAML: {exc}") from exc
     if not isinstance(document, dict):
         raise CommandError(f"{path} does not hold a YAML mapping (found {type(document).__name__})")
-    return document
+    return dict(document)
 
 
 def _run(args: argparse.Namespace, console: Console) -> int:

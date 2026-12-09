@@ -13,8 +13,8 @@ before a real repository meets it.
 
 It exercises:
 
-- the Python `vrg-validate` gates: ruff, mypy, ty, pytest at 100% branch
-  coverage, pip-audit and the license check;
+- the Python `vrg-validate` gates: ruff, ty, pytest at 100% branch coverage,
+  pip-audit and the license check;
 - the CI workflows, the docs site build and its publishing to GitHub Pages;
 - the dependency audit and updates, through three real runtime
   dependencies: `rich`, `PyYAML` and `packaging`;
